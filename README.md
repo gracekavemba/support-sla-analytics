@@ -1,16 +1,14 @@
 # Global SaaS Support & SLA Operations Pipeline
 
-[![Tableau Public Dashboard](https://shields.io)](https://tableau.com)
-![Python](https://shields.io)
-![SQLite](https://shields.io)
+**Live Interactive Dashboard:** https://public.tableau.com/app/profile/grace6648/viz/GlobalSaaSSupportSLAOperationsDashboard/GlobalSaaSSupportSLAOperationsDashboard
 
 ## Business Problem
 Customer support operations often experience rising ticket backlogs and declining Customer Satisfaction (CSAT) scores without clear visibility into where workflow bottlenecks occur. This end-to-end analytics pipeline cleans raw support ticket logs, evaluates **Service Level Agreement (SLA)** compliance across priority tiers, categories, and regions, and visualizes how resolution delays impact customer satisfaction.
 
 ---
 
-## Live Dashboard & Preview
-**[Explore the Live Interactive Dashboard on Tableau Public](https://tableau.com)**
+## Executive Dashboard Preview
+Click the link above to explore the interactive filters (`Region` and `Priority`) on Tableau Public.
 
 ![Global SaaS Support & SLA Operations Dashboard](dashboard_preview.png)
 
